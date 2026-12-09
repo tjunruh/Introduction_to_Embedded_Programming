@@ -16,3 +16,5 @@ This repository contains documentation and example code to learn C coding and ap
 - [Memory Game](projects/memory_game/README.md)
 - [Temperature Sensor](projects/temperature_sensor/README.md)
 - [LCD Library](projects/lcd_library/README.md)
+- [Calculator](projects/calculator/README.md)
+- [Speedster Game](projects/speedster_game/README.md)
